@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>안재건 | Personal Portfolio</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts (Noto Sans KR) -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            scroll-behavior: smooth;
+            color: #333;
+        }
+        /* 네비게이션 바 */
+        .navbar {
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            background-color: rgba(255, 255, 255, 0.96) !important;
+        }
+        /* 히어로 섹션 */
+        .hero-section {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 140px 0 110px;
+            text-align: center;
+        }
+        .hero-section h1 {
+            font-size: 3.2rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        .hero-section p {
+            font-size: 1.25rem;
+            opacity: 0.9;
+        }
+        /* 섹션 공통 */
+        section {
+            padding: 80px 0;
+        }
+        .section-title {
+            font-weight: 700;
+            margin-bottom: 50px;
+            position: relative;
+            display: inline-block;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: #2a5298;
+            margin: 12px auto 0;
+        }
+        /* 프로젝트 카드 */
+        .project-card {
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.07);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            height: 100%;
+        }
+        .project-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+        }
+        .project-icon-box {
+            height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px 12px 0 0;
+            color: white;
+            font-size: 3rem;
+        }
+        /* 기술 스택 배지 */
+        .skill-badge {
+            font-size: 0.95rem;
+            padding: 10px 18px;
+            margin: 6px;
+            border-radius: 30px;
+            background-color: #eef2f7;
+            color: #1e3c72;
+            font-weight: 600;
+            display: inline-block;
+        }
+        footer {
+            background-color: #1a1f2b;
+            color: #adb5bd;
+            padding: 35px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 네비게이션 바 -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#">Jaegeon's Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-2">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 히어로 섹션 -->
+    <header class="hero-section">
+        <div class="container">
+            <h1 class="mb-3">안재건 (Ahn Jaegeon)</h1>
+            <p class="mb-4">Computer Engineering Student &amp; Aspiring Software / AI Developer</p>
+            <a href="#projects" class="btn btn-outline-light btn-lg rounded-pill px-4">View Projects</a>
+        </div>
+    </header>
+
+    <!-- About 섹션 -->
+    <section id="about">
+        <div class="container text-center">
+            <h2 class="section-title">About Me</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <p class="lead text-muted lh-lg">
+                        안녕하세요. 한경국립대학교 컴퓨터공학과에 재학 중인 <strong>안재건</strong>입니다.<br>
+                        웹 프로그래밍, 공공데이터 API 매시업, 파이썬 기반 소프트웨어 개발에 깊은 관심을 가지고 있으며,
+                        사용자 친화적인 서비스와 실용적인 AI 소프트웨어를 구현하는 개발자를 목표로 성장하고 있습니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education 섹션 -->
+    <section id="education" class="bg-light">
+        <div class="container text-center">
+            <h2 class="section-title">Education</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-sm p-4 text-start">
+                        <div class="d-flex justify-content-between align-items-center flex-wrap mb-2">
+                            <h5 class="fw-bold mb-0">한경국립대학교 (Hankyong National University)</h5>
+                            <span class="badge bg-primary">재학 중</span>
+                        </div>
+                        <p class="text-muted mb-2">컴퓨터공학과 (Department of Computer Engineering)</p>
+                        <p class="mb-0 small text-secondary">
+                            주요 수강 과목: 웹프로그래밍, 알고리즘분석, 시스템분석및설계, 클라우드컴퓨팅실습(OpenStack), 빅데이터분석, C/Python 프로그래밍
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects 섹션 (필수 과제 3종 + 개인 프로젝트) -->
+    <section id="projects">
+        <div class="container text-center">
+            <h2 class="section-title">Projects</h2>
+            <div class="row g-4 text-start">
+
+                <!-- 필수 프로젝트 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card">
+                        <div class="project-icon-box" style="background: linear-gradient(135deg, #36d1dc, #5b86e5);">
+                            <i class="fa-solid fa-wind"></i>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <span class="badge bg-info text-dark align-self-start mb-2">Web Mashup</span>
+                            <h5 class="card-title fw-bold">Air Pollution Inquiry Mashup</h5>
+                            <p class="card-text text-muted small flex-grow-1">
+                                공공데이터 대기오염 정보 API를 활용하여 지역별 측정소의 실시간 미세먼지, 초미세먼지, 일산화탄소 등 대기질 지수를 조회할 수 있는 웹 매시업 애플리케이션입니다.
+                            </p>
+                            <a href="https://air-pollution5.netlify.app/" target="_blank" class="btn btn-primary btn-sm mt-3">
+                                View Project <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 필수 프로젝트 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card">
+                        <div class="project-icon-box" style="background: linear-gradient(135deg, #ff758c, #ff7eb3);">
+                            <i class="fa-solid fa-masks-theater"></i>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <span class="badge bg-danger align-self-start mb-2">PWA / Web App</span>
+                            <h5 class="card-title fw-bold">서울시 문화행사 알리미</h5>
+                            <p class="card-text text-muted small flex-grow-1">
+                                서울시 열린데이터광장 API를 연동하여 공연, 전시, 축제 등 다양한 문화행사 정보를 한눈에 탐색하고 확인할 수 있는 반응형 웹(PWA) 서비스입니다.
+                            </p>
+                            <a href="https://seoul-event-notifier.netlify.app/" target="_blank" class="btn btn-primary btn-sm mt-3">
+                                View Project <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 필수 프로젝트 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card">
+                        <div class="project-icon-box" style="background: linear-gradient(135deg, #11998e, #38ef7d);">
+                            <i class="fa-solid fa-book-open-reader"></i>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <span class="badge bg-success align-self-start mb-2">Kakao Map API</span>
+                            <h5 class="card-title fw-bold">Kakao Map을 이용한 서울시 공공도서관 검색 Mashup</h5>
+                            <p class="card-text text-muted small flex-grow-1">
+                                서울시 공공도서관 정보 API와 Kakao Map API를 결합하여, 원하는 지역의 도서관 위치와 상세 정보를 지도 위 마커로 직관적으로 검색할 수 있는 매시업 서비스입니다.
+                            </p>
+                            <a href="https://seoul-library-search-mashup.netlify.app/" target="_blank" class="btn btn-primary btn-sm mt-3">
+                                View Project <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 추가 개인 프로젝트 1 -->
+                <div class="col-md-6 col-lg-6">
+                    <div class="card project-card">
+                        <div class="card-body d-flex flex-column">
+                            <span class="badge bg-secondary align-self-start mb-2">Python GUI</span>
+                            <h5 class="card-title fw-bold">StockGame (가상 주식 투자 시뮬레이터)</h5>
+                            <p class="card-text text-muted small flex-grow-1">
+                                Python의 Tkinter와 Pillow 라이브러리를 활용하여 제작한 GUI 기반 가상 주식 트레이딩 시뮬레이터입니다. 실시간 변동 로직과 포트폴리오 수익률 계산 기능을 구현했습니다.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 추가 개인 프로젝트 2 -->
+                <div class="col-md-6 col-lg-6">
+                    <div class="card project-card">
+                        <div class="card-body d-flex flex-column">
+                            <span class="badge bg-secondary align-self-start mb-2">Python Game</span>
+                            <h5 class="card-title fw-bold">텍스트 기반 로그라이크 전투 프로토타입</h5>
+                            <p class="card-text text-muted small flex-grow-1">
+                                덱빌딩 로그라이크 장르에서 영감을 받아 Python으로 설계한 턴제 전투 시스템 프로토타입입니다. 객체지향 설계를 통해 카드 효과, 상태 이상, 적 AI 패턴을 구현했습니다.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills 섹션 -->
+    <section id="skills" class="bg-light">
+        <div class="container text-center">
+            <h2 class="section-title">Skills</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <span class="skill-badge">HTML5</span>
+                    <span class="skill-badge">CSS3</span>
+                    <span class="skill-badge">JavaScript</span>
+                    <span class="skill-badge">Bootstrap</span>
+                    <span class="skill-badge">Python</span>
+                    <span class="skill-badge">C</span>
+                    <span class="skill-badge">Linux (Ubuntu)</span>
+                    <span class="skill-badge">Git &amp; GitHub</span>
+                    <span class="skill-badge">OpenStack</span>
+                    <span class="skill-badge">REST API Mashup</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact 섹션 -->
+    <section id="contact">
+        <div class="container text-center">
+            <h2 class="section-title">Contact</h2>
+            <p class="text-muted mb-4">프로젝트 협업이나 문의 사항이 있으시면 언제든 연락해 주세요.</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="https://github.com/" target="_blank" class="btn btn-dark rounded-pill px-4">
+                    <i class="fa-brands fa-github me-2"></i>GitHub
+                </a>
+                <a href="mailto:your-email@example.com" class="btn btn-outline-primary rounded-pill px-4">
+                    <i class="fa-solid fa-envelope me-2"></i>Email
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-0 small">&copy; 2026 Ahn Jaegeon. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
